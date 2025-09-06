@@ -732,3 +732,135 @@ body {
   from { opacity: 0; transform: translateX(-600px); }
   to { opacity: 1; transform: translateX(0); }
 }
+
+/* =================================responsive======================== */
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .container,
+  .services,
+  .services1,
+  .vacation-section,
+  .container1 {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-grid,
+  .images-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tour-cards {
+    gap: 30px;
+  }
+
+  .tour-card {
+    width: 200px;
+    height: 300px;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  /* Text scaling */
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.2rem; }
+  p  { font-size: 14px; }
+
+  /* Hero */
+  .div10 {
+    margin-top: 30%;
+    padding: 15px;
+  }
+  .div10 h1 { font-size: 2rem; }
+  .div10 h2 { font-size: 20px; }
+  .div10 h4 { font-size: 16px; }
+  .btn { font-size: 16px; padding: 10px 15px; }
+
+  /* Tour Cards */
+  .tour-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tour-card {
+    width: 90%;
+    max-width: 350px;
+    height: auto;
+  }
+
+  /* Services */
+  .services, .services1 {
+    flex-direction: column;
+    text-align: center;
+  }
+  .service-left img, .service-left1 img {
+    max-width: 90%;
+    margin: auto;
+  }
+  .card-list, .card-list1 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card, .card1 {
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  /* Vacation Section */
+  .vacation-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .images-grid {
+    grid-template-columns: 1fr;
+  }
+  .text-box {
+    margin-top: 20px;
+  }
+
+  /* Culture Gallery */
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  /* Container1 */
+  .container1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+  .image-grid img {
+    width: 100%;
+    height: auto;
+  }
+  .text-section1 {
+    margin-top: 20px;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; }
+  p  { font-size: 13px; }
+
+  .btn {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .tour-card {
+    width: 100%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 15px;
+  }
+}
